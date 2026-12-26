@@ -11,9 +11,13 @@
   <link rel="apple-touch-icon" sizes="76x76" href="/img/avatar.jpg">
   <link rel="icon" href="/img/avatar.jpg">
   
+    <link rel="canonical" href="https://dcldyhb.win/posts_/本科课程/编程/notes/本科/编程/能源系统仿真实验/"/>
+  
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="dcldyhb">
@@ -22,7 +26,7 @@
     <meta name="description" content="能源系统仿真实验 能源系统仿真用数学模型代替实际系统，在计算机上复现系统的稳态或动态过程。课程分四块：能源系统仿真的基本概念、MATLAB 与 Simulink 两个工具平台、机理与数据建模方法，最后是 PV-SOFC 系统仿真实验。 考核：出勤 \(10\%\)、课堂作业 \(30\%\)、项目大作业 \(60\%\)，没有闭卷笔试。 能源系统仿真概述 能源系统与仿真 能源系统是把能源资源转化为">
 <meta property="og:type" content="article">
 <meta property="og:title" content="能源系统仿真实验">
-<meta property="og:url" content="http://dcldyhb.github.io/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%BC%96%E7%A8%8B/notes/%E6%9C%AC%E7%A7%91/%E7%BC%96%E7%A8%8B/%E8%83%BD%E6%BA%90%E7%B3%BB%E7%BB%9F%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C/index.html">
+<meta property="og:url" content="https://dcldyhb.win/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%BC%96%E7%A8%8B/notes/%E6%9C%AC%E7%A7%91/%E7%BC%96%E7%A8%8B/%E8%83%BD%E6%BA%90%E7%B3%BB%E7%BB%9F%E4%BB%BF%E7%9C%9F%E5%AE%9E%E9%AA%8C/index.html">
 <meta property="og:site_name" content="dcldyhb的笔记">
 <meta property="og:description" content="能源系统仿真实验 能源系统仿真用数学模型代替实际系统，在计算机上复现系统的稳态或动态过程。课程分四块：能源系统仿真的基本概念、MATLAB 与 Simulink 两个工具平台、机理与数据建模方法，最后是 PV-SOFC 系统仿真实验。 考核：出勤 \(10\%\)、课堂作业 \(30\%\)、项目大作业 \(60\%\)，没有闭卷笔试。 能源系统仿真概述 能源系统与仿真 能源系统是把能源资源转化为">
 <meta property="og:locale" content="zh_CN">
@@ -77,7 +81,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"dcldyhb.github.io","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.jpeg","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"dcldyhb.win","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -199,7 +203,7 @@
   
 
 <div id="banner" class="banner" parallax=true
-     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+     style="background: url('/img/hero.webp') no-repeat center center; background-size: cover;">
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
@@ -1577,8 +1581,8 @@ class="math inline">\(60\)</span>、<span class="math inline">\(80\
                   <article class="post-next col-6">
                     
                     
-                      <a href="/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%89%A9%E7%90%86/notes/%E6%9C%AC%E7%A7%91/%E7%89%A9%E7%90%86/%E7%83%AD%E8%83%BD%E5%8A%A8%E5%8A%9B%E5%B7%A5%E7%A8%8B%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0/" title="热能动力工程">
-                        <span class="hidden-mobile">热能动力工程</span>
+                      <a href="/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%94%B5%E8%B7%AF/notes/%E6%9C%AC%E7%A7%91/%E7%94%B5%E8%B7%AF/%E7%94%B5%E6%B0%94%E5%B7%A5%E7%A8%8B%E5%8E%9F%E7%90%86/" title="电气工程原理">
+                        <span class="hidden-mobile">电气工程原理</span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>

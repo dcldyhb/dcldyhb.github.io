@@ -11,9 +11,13 @@
   <link rel="apple-touch-icon" sizes="76x76" href="/img/avatar.jpg">
   <link rel="icon" href="/img/avatar.jpg">
   
+    <link rel="canonical" href="https://dcldyhb.win/posts_/本科课程/电路/notes/本科/电路/数字电子技术/"/>
+  
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="dcldyhb">
@@ -22,7 +26,7 @@
     <meta name="description" content="数字电子技术 基本概念 数字量和模拟量 电子电路分为两种  模拟电路 Analog Circuit  处理的是模拟信号 Analog Signal 时间和数值上是连续的 Continuous  数字电路 Digital Circuit  处理的数字信号 Digital Signal 时间和数值上是离散的 Discrete 数值上离散是指为量化单位的整数倍   离散信号在时间上离散，但是数值仍然保留">
 <meta property="og:type" content="article">
 <meta property="og:title" content="数字电子技术">
-<meta property="og:url" content="http://dcldyhb.github.io/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%94%B5%E8%B7%AF/notes/%E6%9C%AC%E7%A7%91/%E7%94%B5%E8%B7%AF/%E6%95%B0%E5%AD%97%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF/index.html">
+<meta property="og:url" content="https://dcldyhb.win/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%94%B5%E8%B7%AF/notes/%E6%9C%AC%E7%A7%91/%E7%94%B5%E8%B7%AF/%E6%95%B0%E5%AD%97%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF/index.html">
 <meta property="og:site_name" content="dcldyhb的笔记">
 <meta property="og:description" content="数字电子技术 基本概念 数字量和模拟量 电子电路分为两种  模拟电路 Analog Circuit  处理的是模拟信号 Analog Signal 时间和数值上是连续的 Continuous  数字电路 Digital Circuit  处理的数字信号 Digital Signal 时间和数值上是离散的 Discrete 数值上离散是指为量化单位的整数倍   离散信号在时间上离散，但是数值仍然保留">
 <meta property="og:locale" content="zh_CN">
@@ -75,7 +79,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"dcldyhb.github.io","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.jpeg","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"dcldyhb.win","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -197,7 +201,7 @@
   
 
 <div id="banner" class="banner" parallax=true
-     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+     style="background: url('/img/hero.webp') no-repeat center center; background-size: cover;">
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
@@ -370,7 +374,7 @@ V_{IH}=2V
 <h4 id="脉冲信号-pulse">脉冲信号 Pulse</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304231355.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304231355.png" srcset="/img/loading.gif" lazyload
 alt="脉冲信号" />
 <figcaption aria-hidden="true">脉冲信号</figcaption>
 </figure>
@@ -390,7 +394,7 @@ alt="脉冲信号" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202603042304792.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202603042304792.png" srcset="/img/loading.gif" lazyload
 alt="正脉冲" />
 <figcaption aria-hidden="true">正脉冲</figcaption>
 </figure>
@@ -399,7 +403,7 @@ alt="正脉冲" />
 <p>信号先从高电平下降到低电平，然后再回到高电平</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202603042305340.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202603042305340.png" srcset="/img/loading.gif" lazyload
 alt="负脉冲" />
 <figcaption aria-hidden="true">负脉冲</figcaption>
 </figure>
@@ -448,7 +452,7 @@ t_f
 Train</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304232652.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304232652.png" srcset="/img/loading.gif" lazyload
 alt="周期脉冲" />
 <figcaption aria-hidden="true">周期脉冲</figcaption>
 </figure>
@@ -471,7 +475,7 @@ D = \frac{t_w}{T} \times 100\%
 Pulse Train</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304232758.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304232758.png" srcset="/img/loading.gif" lazyload
 alt="非周期脉冲" />
 <figcaption aria-hidden="true">非周期脉冲</figcaption>
 </figure>
@@ -480,14 +484,14 @@ alt="非周期脉冲" />
 <p>周期性的波形，每个脉冲的间隔等于一比特时间</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304234158.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260304234158.png" srcset="/img/loading.gif" lazyload
 alt="时钟" />
 <figcaption aria-hidden="true">时钟</figcaption>
 </figure>
 <h4 id="时序图-timing-diagram">时序图 Timing Diagram</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260305135742.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260305135742.png" srcset="/img/loading.gif" lazyload
 alt="时序图" />
 <figcaption aria-hidden="true">时序图</figcaption>
 </figure>
@@ -909,7 +913,7 @@ class="math inline">\(2^n\)</span>
 <p>也称为逻辑状态表</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309192953.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309192953.png" srcset="/img/loading.gif" lazyload
 alt="真值表" />
 <figcaption aria-hidden="true">真值表</figcaption>
 </figure>
@@ -922,14 +926,14 @@ F= A\overline{B}+ \overline{A}B
 <h5 id="逻辑图-logic-circuit">逻辑图 Logic Circuit</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309194716.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309194716.png" srcset="/img/loading.gif" lazyload
 alt="逻辑图" />
 <figcaption aria-hidden="true">逻辑图</figcaption>
 </figure>
 <h5 id="卡诺图-karnaugh-map">卡诺图 Karnaugh Map</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309195457.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309195457.png" srcset="/img/loading.gif" lazyload
 alt="卡诺图" />
 <figcaption aria-hidden="true">卡诺图</figcaption>
 </figure>
@@ -981,7 +985,7 @@ F = A \cdot B = AB
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200148.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200148.png" srcset="/img/loading.gif" lazyload
 alt="与门" />
 <figcaption aria-hidden="true">与门</figcaption>
 </figure>
@@ -1029,7 +1033,7 @@ F = A + B
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/(httpsraw.githubusercontent.comdcldyhbFreshman-Notes-Image-Hostmain20260309200244.png)%0A.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/(httpsraw.githubusercontent.comdcldyhbFreshman-Notes-Image-Hostmain20260309200244.png)%0A.png" srcset="/img/loading.gif" lazyload
 alt="或门" />
 <figcaption aria-hidden="true">或门</figcaption>
 </figure>
@@ -1057,7 +1061,7 @@ F = \overline{A}
 </table>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309201502.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309201502.png" srcset="/img/loading.gif" lazyload
 alt="非门" />
 <figcaption aria-hidden="true">非门</figcaption>
 </figure>
@@ -1067,7 +1071,7 @@ F = \overline{A \cdot B} = \overline{AB}
 \]</span></p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200659.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200659.png" srcset="/img/loading.gif" lazyload
 alt="与非" />
 <figcaption aria-hidden="true">与非</figcaption>
 </figure>
@@ -1077,7 +1081,7 @@ F = \overline{A + B}
 \]</span></p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200711.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200711.png" srcset="/img/loading.gif" lazyload
 alt="或非" />
 <figcaption aria-hidden="true">或非</figcaption>
 </figure>
@@ -1087,7 +1091,7 @@ F = A \oplus B = A\overline{B} + \overline{A}B
 \]</span></p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200719.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200719.png" srcset="/img/loading.gif" lazyload
 alt="异或" />
 <figcaption aria-hidden="true">异或</figcaption>
 </figure>
@@ -1097,7 +1101,7 @@ F = \overline{A \oplus B} = A\overline{B} + \overline{A}B
 \]</span></p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200728.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260309200728.png" srcset="/img/loading.gif" lazyload
 alt="同或" />
 <figcaption aria-hidden="true">同或</figcaption>
 </figure>
@@ -1251,7 +1255,7 @@ Product of Sums (POS) 是指在表达式中包含所有的最小项或最大项<
 <h5 id="逻辑图">逻辑图</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202603181557552.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202603181557552.png" srcset="/img/loading.gif" lazyload
 alt="逻辑图" />
 <figcaption aria-hidden="true">逻辑图</figcaption>
 </figure>
@@ -1493,7 +1497,7 @@ Gates，因为它们可以实现任意的逻辑功能</p>
 \]</span></p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260318191215.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260318191215.png" srcset="/img/loading.gif" lazyload
 alt="逻辑图和逻辑符号" />
 <figcaption aria-hidden="true">逻辑图和逻辑符号</figcaption>
 </figure>
@@ -1625,7 +1629,7 @@ P_i = A_i \oplus B_i
 <h4 id="基本比较器-basic-comparator">基本比较器 Basic Comparator</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325175502.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325175502.png" srcset="/img/loading.gif" lazyload
 alt="基本比较器" />
 <figcaption aria-hidden="true">基本比较器</figcaption>
 </figure>
@@ -1682,7 +1686,7 @@ alt="基本比较器" />
 \]</span></p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325181318.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325181318.png" srcset="/img/loading.gif" lazyload
 alt="一位数值比较器" />
 <figcaption aria-hidden="true">一位数值比较器</figcaption>
 </figure>
@@ -1690,14 +1694,14 @@ alt="一位数值比较器" />
 <p>比较两个多位数的大小时，自高而低地逐位比较，而且只有在高位相等时，才需要比较低位</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325181420.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325181420.png" srcset="/img/loading.gif" lazyload
 alt="四位数值比较器" />
 <figcaption aria-hidden="true">四位数值比较器</figcaption>
 </figure>
 <h4 id="hc85-四位数值比较器">74HC85 四位数值比较器</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325183018.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325183018.png" srcset="/img/loading.gif" lazyload
 alt="74HC85 四位数值比较器" />
 <figcaption aria-hidden="true">74HC85 四位数值比较器</figcaption>
 </figure>
@@ -1713,7 +1717,7 @@ alt="74HC85 四位数值比较器" />
 个不同的信号</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325184241.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325184241.png" srcset="/img/loading.gif" lazyload
 alt="三位二进制编码器" />
 <figcaption aria-hidden="true">三位二进制编码器</figcaption>
 </figure>
@@ -1721,7 +1725,7 @@ alt="三位二进制编码器" />
 <h4 id="f148-优先编码器">74F148 优先编码器</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325191511.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325191511.png" srcset="/img/loading.gif" lazyload
 alt="74F148 优先编码器" />
 <figcaption aria-hidden="true">74F148 优先编码器</figcaption>
 </figure>
@@ -1750,7 +1754,7 @@ class="math inline">\(A_2\)</span></li>
 Decimal-to-BCD Encoder</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325193054.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325193054.png" srcset="/img/loading.gif" lazyload
 alt="二-十进制编码器" />
 <figcaption aria-hidden="true">二-十进制编码器</figcaption>
 </figure>
@@ -1761,7 +1765,7 @@ BCD 码</p>
 <h4 id="二进制译码器-binary-decoder">二进制译码器 Binary Decoder</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325193549.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260325193549.png" srcset="/img/loading.gif" lazyload
 alt="二进制译码器" />
 <figcaption aria-hidden="true">二进制译码器</figcaption>
 </figure>
@@ -1770,7 +1774,7 @@ Generator，因为每一路输出都对应输入变量的一个最小项</p>
 <h5 id="线--8线二进制译码器-74ls138">3线- 8线二进制译码器 74LS138</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328165051.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328165051.png" srcset="/img/loading.gif" lazyload
 alt="74LS138 3线- 8线二进制译码器" />
 <figcaption aria-hidden="true">74LS138 3线- 8线二进制译码器</figcaption>
 </figure>
@@ -1792,7 +1796,7 @@ class="math inline">\(\overline{Y_i} = \overline{m_i}\)</span>）</li>
 <h5 id="线--16线二进制译码器-74hc154">4线- 16线二进制译码器 74HC154</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328182221.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328182221.png" srcset="/img/loading.gif" lazyload
 alt="74HC154 4线- 16线二进制译码器" />
 <figcaption aria-hidden="true">74HC154 4线-
 16线二进制译码器</figcaption>
@@ -1811,7 +1815,7 @@ class="math inline">\(\overline{Y_0} \sim
 <span class="math inline">\(10\)</span> 组不同的高低电平输出</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328183937.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328183937.png" srcset="/img/loading.gif" lazyload
 alt="74LS42 二-十进制译码器" />
 <figcaption aria-hidden="true">74LS42 二-十进制译码器</figcaption>
 </figure>
@@ -1821,7 +1825,7 @@ alt="74LS42 二-十进制译码器" />
 <p>将数字信号转换为视觉信号</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328191712.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328191712.png" srcset="/img/loading.gif" lazyload
 alt="74LS47 显示译码器" />
 <figcaption aria-hidden="true">74LS47 显示译码器</figcaption>
 </figure>
@@ -1851,28 +1855,28 @@ class="math inline">\(1\)</span></li>
 <h6 id="隐消高位无效零">隐消高位无效零</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328192926.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328192926.png" srcset="/img/loading.gif" lazyload
 alt="示例" />
 <figcaption aria-hidden="true">示例</figcaption>
 </figure>
 <h6 id="隐销低位无效零">隐销低位无效零</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328193226.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328193226.png" srcset="/img/loading.gif" lazyload
 alt="示例" />
 <figcaption aria-hidden="true">示例</figcaption>
 </figure>
 <h3 id="代码转换器-code-converter">代码转换器 Code Converter</h3>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328193754.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328193754.png" srcset="/img/loading.gif" lazyload
 alt="二进制码和格雷码之间的转换" />
 <figcaption aria-hidden="true">二进制码和格雷码之间的转换</figcaption>
 </figure>
 <h3 id="数据选择器-multiplexer">数据选择器 Multiplexer</h3>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328201830.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328201830.png" srcset="/img/loading.gif" lazyload
 alt="数据选择器" />
 <figcaption aria-hidden="true">数据选择器</figcaption>
 </figure>
@@ -1894,7 +1898,7 @@ alt="数据选择器" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328202016.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328202016.png" srcset="/img/loading.gif" lazyload
 alt="74LS153 数据选择器" />
 <figcaption aria-hidden="true">74LS153 数据选择器</figcaption>
 </figure>
@@ -1907,7 +1911,7 @@ class="math inline">\(Y_i\)</span>，两组数据共用一个地址选择端</li
 <h4 id="hc157a-四重二输入数据选择器">74HC157A 四重二输入数据选择器</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328211719.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328211719.png" srcset="/img/loading.gif" lazyload
 alt="74HC157A 四重二输入数据选择器" />
 <figcaption aria-hidden="true">74HC157A
 四重二输入数据选择器</figcaption>
@@ -1940,7 +1944,7 @@ class="math inline">\(1\)</span> 表示逻辑：当此端输入为
 <h4 id="hc15-8-输入数据选择器">4HC15 8 输入数据选择器</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328211825.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328211825.png" srcset="/img/loading.gif" lazyload
 alt="4HC15 8 输入数据选择器" />
 <figcaption aria-hidden="true">4HC15 8 输入数据选择器</figcaption>
 </figure>
@@ -1980,7 +1984,7 @@ class="math inline">\(S_0 \sim S_2\)</span>
 <h3 id="数据分配器-demultiplexer">数据分配器 Demultiplexer</h3>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328213002.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328213002.png" srcset="/img/loading.gif" lazyload
 alt="数据分配器" />
 <figcaption aria-hidden="true">数据分配器</figcaption>
 </figure>
@@ -2026,7 +2030,7 @@ class="math inline">\(\bar{Y}_0 \sim \bar{Y}_7\)</span> 都被强制拉高为
 Parity Generator/Checker</h3>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328213308.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260328213308.png" srcset="/img/loading.gif" lazyload
 alt="校验器" />
 <figcaption aria-hidden="true">校验器</figcaption>
 </figure>
@@ -2038,7 +2042,7 @@ alt="校验器" />
 Set-Reset Latch</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522203354.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522203354.png" srcset="/img/loading.gif" lazyload
 alt="S-R 锁存器" />
 <figcaption aria-hidden="true">S-R 锁存器</figcaption>
 </figure>
@@ -2100,7 +2104,7 @@ class="math inline">\(0\)</span>，另一个不变</li>
 S-R Latch</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522204242.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522204242.png" srcset="/img/loading.gif" lazyload
 alt="门控 S-R 锁存器" />
 <figcaption aria-hidden="true">门控 S-R 锁存器</figcaption>
 </figure>
@@ -2150,7 +2154,7 @@ alt="门控 S-R 锁存器" />
 Flip-flop</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522205006.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522205006.png" srcset="/img/loading.gif" lazyload
 alt="边沿触发器" />
 <figcaption aria-hidden="true">边沿触发器</figcaption>
 </figure>
@@ -2194,7 +2198,7 @@ alt="边沿触发器" />
 触发器 Edge-triggered J-K Flip-flop</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522205259.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260522205259.png" srcset="/img/loading.gif" lazyload
 alt="边沿触发 J-K 触发器" />
 <figcaption aria-hidden="true">边沿触发 J-K 触发器</figcaption>
 </figure>
@@ -2246,7 +2250,7 @@ Q^{n+1} = S + \overline{R}Q^n = J\overline{Q^n} + \overline{K}Q^n
 <h6 id="t-触发器-t-flip-flop">T 触发器 T Flip-flop</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523184510.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523184510.png" srcset="/img/loading.gif" lazyload
 alt="T 触发器" />
 <figcaption aria-hidden="true">T 触发器</figcaption>
 </figure>
@@ -2258,7 +2262,7 @@ Q^{n+1} = T\overline{Q^n} + \overline{T}Q^n = T \oplus Q^n
 Delay Time</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523192942.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523192942.png" srcset="/img/loading.gif" lazyload
 alt="TPD" />
 <figcaption aria-hidden="true">TPD</figcaption>
 </figure>
@@ -2266,7 +2270,7 @@ alt="TPD" />
 <h6 id="设置时间-set-up-time">设置时间 Set-up Time</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523193856.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523193856.png" srcset="/img/loading.gif" lazyload
 alt="Ts" />
 <figcaption aria-hidden="true">Ts</figcaption>
 </figure>
@@ -2274,7 +2278,7 @@ alt="Ts" />
 <h6 id="保持时间-hold-time">保持时间 Hold Time</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523195134.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523195134.png" srcset="/img/loading.gif" lazyload
 alt="TH" />
 <figcaption aria-hidden="true">TH</figcaption>
 </figure>
@@ -2282,20 +2286,20 @@ alt="TH" />
 <h5 id="数码寄存器">数码寄存器</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523201848.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523201848.png" srcset="/img/loading.gif" lazyload
 alt="四位数码寄存器" />
 <figcaption aria-hidden="true">四位数码寄存器</figcaption>
 </figure>
 <p>截取输入信号的某一部分，并将其存储在寄存器中，直到下一次时钟信号到来时才更新</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523202121.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523202121.png" srcset="/img/loading.gif" lazyload
 alt="二位二进制减法计数器" />
 <figcaption aria-hidden="true">二位二进制减法计数器</figcaption>
 </figure>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523202225.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260523202225.png" srcset="/img/loading.gif" lazyload
 alt="二位二进制加法计数器" />
 <figcaption aria-hidden="true">二位二进制加法计数器</figcaption>
 </figure>
@@ -2312,7 +2316,7 @@ class="math inline">\(2^n\)</span> 分频</p>
 <p>触发器的时钟脉冲为别的触发器的输出信号，各个触发器的状态变化时间先后不一</p>
 <h5 id="异步计数器-1">异步计数器</h5>
 <p><img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202605232119317.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202605232119317.png" srcset="/img/loading.gif" lazyload
 alt="三位二进制异步减法计数器" /> <span class="math inline">\(n\)</span>
 个触发器可以实现模 <span class="math inline">\(2^n\)</span></p>
 <p><span class="math display">\[
@@ -2324,13 +2328,13 @@ alt="三位二进制异步减法计数器" /> <span class="math inline">\(n\)</s
 <h5 id="同步计数器">同步计数器</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202605250023619.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202605250023619.png" srcset="/img/loading.gif" lazyload
 alt="二位二进制同步加法计数器" />
 <figcaption aria-hidden="true">二位二进制同步加法计数器</figcaption>
 </figure>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202605250026549.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202605250026549.png" srcset="/img/loading.gif" lazyload
 alt="74HC64 四位同步计数器" />
 <figcaption aria-hidden="true">74HC64 四位同步计数器</figcaption>
 </figure>
@@ -2435,7 +2439,7 @@ class="math inline">\(0\)</span></li>
 <h4 id="施密特触发器">施密特触发器</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260525011039.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/20260525011039.png" srcset="/img/loading.gif" lazyload
 alt="施密特触发器" />
 <figcaption aria-hidden="true">施密特触发器</figcaption>
 </figure>

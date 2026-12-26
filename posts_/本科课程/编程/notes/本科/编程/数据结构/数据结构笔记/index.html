@@ -11,9 +11,13 @@
   <link rel="apple-touch-icon" sizes="76x76" href="/img/avatar.jpg">
   <link rel="icon" href="/img/avatar.jpg">
   
+    <link rel="canonical" href="https://dcldyhb.win/posts_/本科课程/编程/notes/本科/编程/数据结构/数据结构笔记/"/>
+  
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="dcldyhb">
@@ -22,7 +26,7 @@
     <meta name="description" content="数据结构笔记 oiWiki 中的数据结构 引言 算法与数据结构 数据结构的研究内容  数据之间的逻辑关系，以及这种关系对应的操作 储存实现：数据及逻辑关系的存储 运算实现：具体存储模式下，运算的实现，即算法  数据的逻辑结构  集合结构 次序任意，元素之间除了同处于一个集合内之外没有任意其他的关系. 线性结构 数据元素的有序排列，除了头尾的元素外其余元素都有一个前趋和一个后继. 树形结构 除了根元">
 <meta property="og:type" content="article">
 <meta property="og:title" content="数据结构笔记">
-<meta property="og:url" content="http://dcldyhb.github.io/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%BC%96%E7%A8%8B/notes/%E6%9C%AC%E7%A7%91/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E7%AC%94%E8%AE%B0/index.html">
+<meta property="og:url" content="https://dcldyhb.win/posts_/%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B/%E7%BC%96%E7%A8%8B/notes/%E6%9C%AC%E7%A7%91/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E7%AC%94%E8%AE%B0/index.html">
 <meta property="og:site_name" content="dcldyhb的笔记">
 <meta property="og:description" content="数据结构笔记 oiWiki 中的数据结构 引言 算法与数据结构 数据结构的研究内容  数据之间的逻辑关系，以及这种关系对应的操作 储存实现：数据及逻辑关系的存储 运算实现：具体存储模式下，运算的实现，即算法  数据的逻辑结构  集合结构 次序任意，元素之间除了同处于一个集合内之外没有任意其他的关系. 线性结构 数据元素的有序排列，除了头尾的元素外其余元素都有一个前趋和一个后继. 树形结构 除了根元">
 <meta property="og:locale" content="zh_CN">
@@ -75,7 +79,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"dcldyhb.github.io","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.jpeg","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"dcldyhb.win","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -197,7 +201,7 @@
   
 
 <div id="banner" class="banner" parallax=true
-     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+     style="background: url('/img/hero.webp') no-repeat center center; background-size: cover;">
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
@@ -307,7 +311,7 @@
 <li><strong>树形结构</strong>
 除了根元素之外，每个节点都有且仅有一个前趋，但是后继数量不限.</li>
 <li><strong>图形结构</strong> 每个元素的前趋和后继数量都不限 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/FourLogicalDataStructures.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/FourLogicalDataStructures.png" srcset="/img/loading.gif" lazyload
 alt="FourLogicalDataStructures" /></li>
 </ul>
 <h4 id="数据结构的操作">数据结构的操作</h4>
@@ -467,7 +471,7 @@ class="math inline">\(A_{i+1}\)</span></p></li>
 class="math inline">\(A_{n-1}\)</span> 只有前趋</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503271603830.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503271603830.png" srcset="/img/loading.gif" lazyload
 alt="线性表" />
 <figcaption aria-hidden="true">线性表</figcaption>
 </figure></li>
@@ -517,7 +521,7 @@ class="math inline">\(i\)</span> 个位置的元素</li>
 <figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-keyword">template</span>&lt;<span class="hljs-keyword">class</span> <span class="hljs-title class_">elemType</span>&gt;<br>seqList&lt;elemType&gt;::<span class="hljs-built_in">seqList</span>(<span class="hljs-type">int</span> initSize)<br>&#123;<br>  data = <span class="hljs-keyword">new</span> elemType[initSize];<br>  maxSize = initSize;<br>  currentLength = <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503271640573.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503271640573.png" srcset="/img/loading.gif" lazyload
 alt="seqList" />
 <figcaption aria-hidden="true">seqList</figcaption>
 </figure>
@@ -547,7 +551,7 @@ alt="seqList" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503271747022.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503271747022.png" srcset="/img/loading.gif" lazyload
 alt="seqList::insert" />
 <figcaption aria-hidden="true">seqList::insert</figcaption>
 </figure>
@@ -558,7 +562,7 @@ alt="seqList::insert" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281230588.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281230588.png" srcset="/img/loading.gif" lazyload
 alt="seqList::doublespace" />
 <figcaption aria-hidden="true">seqList::doublespace</figcaption>
 </figure>
@@ -566,7 +570,7 @@ alt="seqList::doublespace" />
 <h6 id="remove"><code>remove</code></h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281238735.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281238735.png" srcset="/img/loading.gif" lazyload
 alt="seqlist::remove" />
 <figcaption aria-hidden="true">seqlist::remove</figcaption>
 </figure>
@@ -580,7 +584,7 @@ alt="seqlist::remove" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281247119.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281247119.png" srcset="/img/loading.gif" lazyload
 alt="单链表" />
 <figcaption aria-hidden="true">单链表</figcaption>
 </figure>
@@ -592,7 +596,7 @@ alt="单链表" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281407312.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281407312.png" srcset="/img/loading.gif" lazyload
 alt="带头节点的单链表" />
 <figcaption aria-hidden="true">带头节点的单链表</figcaption>
 </figure>
@@ -617,7 +621,7 @@ alt="带头节点的单链表" />
 <h5 id="构造函数-1">构造函数</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281418321.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281418321.png" srcset="/img/loading.gif" lazyload
 alt="sLinklist" />
 <figcaption aria-hidden="true">sLinklist</figcaption>
 </figure>
@@ -629,7 +633,7 @@ alt="sLinklist" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281420756.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281420756.png" srcset="/img/loading.gif" lazyload
 alt="sLinkList::clear" />
 <figcaption aria-hidden="true">sLinkList::clear</figcaption>
 </figure>
@@ -650,7 +654,7 @@ alt="sLinkList::clear" />
 </ol>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281437080.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281437080.png" srcset="/img/loading.gif" lazyload
 alt="sLinkList::insert" />
 <figcaption aria-hidden="true">sLinkList::insert</figcaption>
 </figure>
@@ -665,7 +669,7 @@ alt="sLinkList::insert" />
 </ol>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281444167.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503281444167.png" srcset="/img/loading.gif" lazyload
 alt="sLinkList::remove" />
 <figcaption aria-hidden="true">sLinkList::remove</figcaption>
 </figure>
@@ -713,7 +717,7 @@ alt="sLinkList::remove" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291712872.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291712872.png" srcset="/img/loading.gif" lazyload
 alt="双链表" />
 <figcaption aria-hidden="true">双链表</figcaption>
 </figure>
@@ -725,7 +729,7 @@ alt="双链表" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291715359.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291715359.png" srcset="/img/loading.gif" lazyload
 alt="dLinkList" />
 <figcaption aria-hidden="true">dLinkList</figcaption>
 </figure>
@@ -743,7 +747,7 @@ alt="dLinkList" />
 </ol>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291718343.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291718343.png" srcset="/img/loading.gif" lazyload
 alt="dLinkList::insert" />
 <figcaption aria-hidden="true">dLinkList::insert</figcaption>
 </figure>
@@ -758,7 +762,7 @@ alt="dLinkList::insert" />
 </ol>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291730399.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291730399.png" srcset="/img/loading.gif" lazyload
 alt="dLinkList::remove" />
 <figcaption aria-hidden="true">dLinkList::remove</figcaption>
 </figure>
@@ -769,7 +773,7 @@ alt="dLinkList::remove" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291732560.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291732560.png" srcset="/img/loading.gif" lazyload
 alt="单循环链表" />
 <figcaption aria-hidden="true">单循环链表</figcaption>
 </figure>
@@ -788,7 +792,7 @@ alt="单循环链表" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291811552.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291811552.png" srcset="/img/loading.gif" lazyload
 alt="栈" />
 <figcaption aria-hidden="true">栈</figcaption>
 </figure>
@@ -813,7 +817,7 @@ alt="栈" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291817453.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291817453.png" srcset="/img/loading.gif" lazyload
 alt="顺序栈" />
 <figcaption aria-hidden="true">顺序栈</figcaption>
 </figure>
@@ -871,7 +875,7 @@ class="math inline">\(O(n)\)</span> （需要 <code>doublespace</code>
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291834782.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503291834782.png" srcset="/img/loading.gif" lazyload
 alt="链接栈" />
 <figcaption aria-hidden="true">链接栈</figcaption>
 </figure>
@@ -919,7 +923,7 @@ class="math inline">\(O(1)\)</span>，因为都是对栈顶进行操作</li>
 <figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span><br><span class="hljs-function"></span>&#123;<br>  ...<br>  r1:<span class="hljs-built_in">f1</span>();<br>  r2:<br>  ..<br>&#125;<br><br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">f1</span><span class="hljs-params">()</span></span><br><span class="hljs-function"></span>&#123;<br>  ...<br>  t1:<span class="hljs-built_in">f2</span>();<br>  t2:<br>  ...<br>&#125;<br><br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">f2</span><span class="hljs-params">()</span></span><br><span class="hljs-function"></span>&#123;<br>  ...<br>  ...<br>&#125;<br></code></pre></td></tr></table></figure>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503301445662.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/img/202503301445662.png" srcset="/img/loading.gif" lazyload
 alt="函数执行过程" />
 <figcaption aria-hidden="true">函数执行过程</figcaption>
 </figure>
@@ -1064,7 +1068,7 @@ href="/本科/编程/数据结构/中缀计算式转换为后缀计算式.md">�
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503310847159.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503310847159.png" srcset="/img/loading.gif" lazyload
 alt="队列" />
 <figcaption aria-hidden="true">队列</figcaption>
 </figure>
@@ -1097,7 +1101,7 @@ alt="队列" />
 <h4 id="队头位置固定">队头位置固定</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311613560.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311613560.png" srcset="/img/loading.gif" lazyload
 alt="队头位置固定" />
 <figcaption aria-hidden="true">队头位置固定</figcaption>
 </figure>
@@ -1106,7 +1110,7 @@ class="math inline">\(O(n)\)</span>，因为出队时需要将所有元素向前
 <h4 id="队头位置不固定">队头位置不固定</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311614368.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311614368.png" srcset="/img/loading.gif" lazyload
 alt="队头位置不固定" />
 <figcaption aria-hidden="true">队头位置不固定</figcaption>
 </figure>
@@ -1116,7 +1120,7 @@ class="math inline">\(O(1)\)</span>
 <h4 id="循环队列">循环队列</h4>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311626377.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311626377.png" srcset="/img/loading.gif" lazyload
 alt="循环队列" />
 <figcaption aria-hidden="true">循环队列</figcaption>
 </figure>
@@ -1179,7 +1183,7 @@ alt="循环队列" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311804800.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311804800.png" srcset="/img/loading.gif" lazyload
 alt="链接队列" />
 <figcaption aria-hidden="true">链接队列</figcaption>
 </figure>
@@ -1307,7 +1311,7 @@ Tree）是节点的有限集合，要么为空，要么由一个根节点以及�
 <h5 id="满二叉树">满二叉树</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311916690.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311916690.png" srcset="/img/loading.gif" lazyload
 alt="满二叉树" />
 <figcaption aria-hidden="true">满二叉树</figcaption>
 </figure>
@@ -1325,7 +1329,7 @@ class="math inline">\(2^{n-1}\)</span></li>
 <h5 id="完全二叉树">完全二叉树</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311917668.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202503311917668.png" srcset="/img/loading.gif" lazyload
 alt="完全二叉树" />
 <figcaption aria-hidden="true">完全二叉树</figcaption>
 </figure>
@@ -1432,7 +1436,7 @@ class="math inline">\(2i+1\)</span></li>
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504031058255.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504031058255.png" srcset="/img/loading.gif" lazyload
 alt="顺序二叉树" />
 <figcaption aria-hidden="true">顺序二叉树</figcaption>
 </figure>
@@ -1445,7 +1449,7 @@ alt="顺序二叉树" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504041445826.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504041445826.png" srcset="/img/loading.gif" lazyload
 alt="标准形式" />
 <figcaption aria-hidden="true">标准形式</figcaption>
 </figure>
@@ -1454,7 +1458,7 @@ alt="标准形式" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504041445472.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504041445472.png" srcset="/img/loading.gif" lazyload
 alt="广义标准形式" />
 <figcaption aria-hidden="true">广义标准形式</figcaption>
 </figure>
@@ -1626,7 +1630,7 @@ alt="广义标准形式" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504141528425.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504141528425.png" srcset="/img/loading.gif" lazyload
 alt="huffmanTree" />
 <figcaption aria-hidden="true">huffmanTree</figcaption>
 </figure>
@@ -1701,7 +1705,7 @@ class="math inline">\(K\)</span>
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504211450009.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504211450009.png" srcset="/img/loading.gif" lazyload
 alt="树的存储实现" />
 <figcaption aria-hidden="true">树的存储实现</figcaption>
 </figure>
@@ -1725,7 +1729,7 @@ alt="树的存储实现" />
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504211559361.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504211559361.png" srcset="/img/loading.gif" lazyload
 alt="孩子兄弟链" />
 <figcaption aria-hidden="true">孩子兄弟链</figcaption>
 </figure>
@@ -1812,7 +1816,7 @@ k_{2i},\quad k_i &lt; k{2i+1} \quad (i = 1,2,\ldots,\lfloor
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504081709343.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504081709343.png" srcset="/img/loading.gif" lazyload
 alt="binaryHeap" />
 <figcaption aria-hidden="true">binaryHeap</figcaption>
 </figure>
@@ -2186,7 +2190,7 @@ class="math inline">\(h\)</span> 的斐波那契树</li>
 <h6 id="ll-问题">LL 问题</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504141158768.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504141158768.png" srcset="/img/loading.gif" lazyload
 alt="LL" />
 <figcaption aria-hidden="true">LL</figcaption>
 </figure>
@@ -2203,7 +2207,7 @@ alt="LL" />
 <h6 id="lr-问题">LR 问题</h6>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504141206204.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504141206204.png" srcset="/img/loading.gif" lazyload
 alt="LR" />
 <figcaption aria-hidden="true">LR</figcaption>
 </figure>
@@ -2246,7 +2250,7 @@ n)\)</span></p>
 <h5 id="情况-a">情况 a</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191603536.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191603536.png" srcset="/img/loading.gif" lazyload
 alt="Sitiationa" />
 <figcaption aria-hidden="true">Sitiationa</figcaption>
 </figure>
@@ -2254,7 +2258,7 @@ alt="Sitiationa" />
 <h5 id="情况-b">情况 b</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191604348.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191604348.png" srcset="/img/loading.gif" lazyload
 alt="Situationb" />
 <figcaption aria-hidden="true">Situationb</figcaption>
 </figure>
@@ -2262,7 +2266,7 @@ alt="Situationb" />
 <h5 id="情况-c">情况 c</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191607359.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191607359.png" srcset="/img/loading.gif" lazyload
 alt="Situationc" />
 <figcaption aria-hidden="true">Situationc</figcaption>
 </figure>
@@ -2270,7 +2274,7 @@ alt="Situationc" />
 <h5 id="情况-d">情况 d</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191609189.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191609189.png" srcset="/img/loading.gif" lazyload
 alt="Situationd" />
 <figcaption aria-hidden="true">Situationd</figcaption>
 </figure>
@@ -2278,7 +2282,7 @@ alt="Situationd" />
 <h5 id="情况-e">情况 e</h5>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191613240.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504191613240.png" srcset="/img/loading.gif" lazyload
 alt="Situatione" />
 <figcaption aria-hidden="true">Situatione</figcaption>
 </figure>
@@ -2406,7 +2410,7 @@ class="math inline">\(m\)</span> 的素数</p>
 <p>当散列发生冲突时，依次<strong>探测下一个单元</strong>，直到发现一个空单元</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504210826498.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202504210826498.png" srcset="/img/loading.gif" lazyload
 alt="线性探测法" />
 <figcaption aria-hidden="true">线性探测法</figcaption>
 </figure>
@@ -2926,7 +2930,7 @@ class="math inline">\(n-1\)</span> 条边</li>
 class="math inline">\(A\)</span> 来表示该有向图</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505212328867.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505212328867.png" srcset="/img/loading.gif" lazyload
 alt="有向图的邻接矩阵" />
 <figcaption aria-hidden="true">有向图的邻接矩阵</figcaption>
 </figure>
@@ -2948,7 +2952,7 @@ class="math inline">\(A[i][j]=0\)</span></li>
 class="math inline">\(A\)</span> 来表示该无向图</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505212332916.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505212332916.png" srcset="/img/loading.gif" lazyload
 alt="无向图的邻接矩阵" />
 <figcaption aria-hidden="true">无向图的邻接矩阵</figcaption>
 </figure>
@@ -2996,7 +3000,7 @@ class="math inline">\(n_2\)</span>。<strong>适合稠密网</strong></li>
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505222230615.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505222230615.png" srcset="/img/loading.gif" lazyload
 alt="邻接表" />
 <figcaption aria-hidden="true">邻接表</figcaption>
 </figure>
@@ -3109,7 +3113,7 @@ class="math inline">\(G_r\)</span></strong>。得到的深度优先遍历森林�
 </ul>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505230120835.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505230120835.png" srcset="/img/loading.gif" lazyload
 alt="哥尼斯堡七桥问题" />
 <figcaption aria-hidden="true">哥尼斯堡七桥问题</figcaption>
 </figure>
@@ -3131,7 +3135,7 @@ alt="哥尼斯堡七桥问题" />
 <p>找出路径上的另外一个尚有未访问的边的顶点，开始另一次深度优先的搜索，将得到的遍历序列拼接到原来的序列中，直到所有的边都已被访问</p>
 <figure>
 <img
-src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505230128080.png" srcset="/img/loading.jpeg" lazyload
+src="https://raw.githubusercontent.com/dcldyhb/Freshman-Notes-Image-Host/main/202505230128080.png" srcset="/img/loading.gif" lazyload
 alt="欧拉回路解决方法" />
 <figcaption aria-hidden="true">欧拉回路解决方法</figcaption>
 </figure>
